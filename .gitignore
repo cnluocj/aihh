@@ -1,0 +1,7 @@
+# 默认忽略所有文件
+*
+
+# 仅追踪 AI 文档和 gitignore 自身
+!.gitignore
+!AGENT.md
+!CLAUDE.md
